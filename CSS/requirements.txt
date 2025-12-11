@@ -1,0 +1,21 @@
+fastapi
+uvicorn
+sqlmodel
+pydantic
+pydantic-settings
+
+streamlit
+requests
+
+scikit-learn
+joblib
+pandas
+numpy
+
+python-multipart
+
+# Database drivers (SQLite included by default; MySQL optional)
+sqlalchemy
+
+# If using CORS
+fastapi[all]
